@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dorpsgarage Racer">
+  <title>Dorpsgarage Racer</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" aria-label="Dorpsgarage Racer"></canvas>
+
+    <section id="startScreen" class="panel">
+      <h1>Dorpsgarage Racer</h1>
+      <p>Ontwijk het verkeer en haal de hoogste score.</p>
+      <button id="startBtn" class="primary">Start spel</button>
+      <p class="small">Besturing: tik links of rechts op het scherm.</p>
+    </section>
+
+    <section id="gameOverScreen" class="panel hidden">
+      <h2>Game over</h2>
+      <p id="finalScore">Score: 0</p>
+      <p id="bestScore">Highscore: 0</p>
+      <button id="restartBtn" class="primary">Opnieuw spelen</button>
+    </section>
+
+    <header id="hud" class="hidden">
+      <span id="score">Score 0</span>
+      <span id="speed">Snelheid 1</span>
+    </header>
+
+    <div id="controls" class="hidden" aria-label="Bediening">
+      <button id="leftBtn" aria-label="Links">◀</button>
+      <button id="rightBtn" aria-label="Rechts">▶</button>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
